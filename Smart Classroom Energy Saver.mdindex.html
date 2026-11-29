@@ -1,0 +1,296 @@
+Room 101 · Smart Energy LabDemo · device not linked
+
+# Dashboard
+
+person
+
+sensors Telemetry Synced
+
+Demo Mode Active
+
+Simulated NodeMCU ESP8266 telemetry
+
+wifi Wi-Fi: demo · Simulated
+
+Last Event: Demo ready: tap Simulate entry
+
+ESP-V0
+
+Live Classroom Census group
+
+3 Students in Lab
+
+OCCUPIED
+
+smart_toy **Auto Mode:** Occupancy Driven
+
+bolt 190 W Active
+
+developer_board
+
+## Presentation Hardware Simulator
+
+Tap to trigger IR pins
+
+power
+
+## Active Appliance Telemetry
+
+4/5 Devices ON (190 W)
+
+lightbulb
+
+ON
+
+Lamp 01 (Row A)
+
+Relay V4 · GPIO 14 20 W
+
+lightbulb
+
+ON
+
+Lamp 02 (Row B)
+
+Relay V5 · GPIO 12 20 W
+
+lightbulb
+
+ON
+
+Lamp 03 (Row C)
+
+Relay V6 · GPIO 13 20 W
+
+lightbulb
+
+ON
+
+Lamp 04 (Row D)
+
+Relay V7 · GPIO 15 20 W
+
+ON
+
+Ceiling Fan 01
+
+Relay V8 · GPIO 16 75 W
+
+tune
+
+Quick Relay Overview
+
+5 Active Channels · Optocoupler Bank
+
+### Automation Override Center
+
+Switch between sensor-driven automation and manual pins
+
+Blynk V2
+
+timer
+
+Vacancy Timeout Delay
+
+Auto shut-off when count reaches 0
+
+Instant (0s delay)
+
+### Physical Relay Bank Override
+
+Optocoupler 4-Channel Active Low 5V Module
+
+Blynk V3-V7
+
+power_settings_new
+
+Master Relay Cutoff
+
+Virtual Pin V3 · Emergency Kill-switch
+
+lightbulb
+
+Relay 1: Lamp 1 (20W)
+
+CONFIRMED
+
+GPIO 14 \[D5\] · Active Low
+
+lightbulb
+
+Relay 2: Lamp 2 (20W)
+
+CONFIRMED
+
+GPIO 12 \[D6\] · Active Low
+
+lightbulb
+
+Relay 3: Lamp 3 (20W)
+
+CONFIRMED
+
+GPIO 13 \[D7\] · Active Low
+
+lightbulb
+
+Relay 4: Lamp 4 (20W)
+
+CONFIRMED
+
+GPIO 15 \[D8\] · Active Low
+
+mode_fan
+
+Relay 5: Fan 1 (75W)
+
+CONFIRMED
+
+GPIO 16 \[D0\] · Active Low
+
+info
+
+**Calculated estimates based on relay run-time (No physical meter IC attached).** NodeMCU ESP8266 calculates power mathematically using specified appliance loads.
+
+Active Classroom Load
+
+190 Watts
+
+Lamps (40W) + Fans (150W)
+
+100%
+
+### Wattage & Schedule Config
+
+Dynamic Recalculation
+
+Lamp (ea)
+
+W
+
+Fan (ea)
+
+W
+
+Lab Hours
+
+h
+
+### Estimated Daily Savings vs Unmanaged Schedule
+
+Unmanaged Baseline
+
+1.52 kWh
+
+Continuous ON (8 hrs)
+
+Smart IoT Managed
+
+0.68 kWh
+
+55% Saved (Vacant cuts)
+
+Projected Monthly Cost Avoidance: \~18.48 kWh / room
+
+Entries listed before you press a button are sample demo data.
+
+### Sensor Event Chronicle
+
+Chronological hardware trigger buffer
+
+Live Buffer
+
+IR1 Trigger: Student entered (Count: 3)
+
+10:42:15 AM · Pin D1 Rising Edge
+
+\[Demo Data\]
+
+Relay Bank 1-4 Energized
+
+10:39:10 AM · V4-V7 Set HIGH
+
+\[Demo Data\]
+
+IR1 Trigger: Student entered (Count: 2)
+
+10:38:40 AM · Pin D1 Rising Edge
+
+\[Demo Data\]
+
+Mode Initialized -> Autonomous
+
+10:35:00 AM · Virtual Pin V2 = 0
+
+\[Demo Data\]
+
+IR1 Trigger: First Student entered (Count: 1)
+
+10:35:02 AM · Occupancy Switch -> OCCUPIED
+
+\[Demo Data\]
+
+### Telemetry Mode Selection
+
+Toggle between live hardware polling and presentation simulator
+
+swap_horiz
+
+sensors
+
+MQTT Broker & Blynk 2.0 Webhook
+
+No backend linked · Demo Mode
+
+NOT LINKED
+
+### Blynk 2.0 Virtual Pin Mapping
+
+Virtual pin datastreams (V0 - V7)
+
+hub
+
+| Pin | Hardware GPIO | Datastream Function | Direction |
+| --- | --- | --- | --- |
+| V0 | -- | Student Counter (Int) | MCU → App |
+| V1 | -- | Room State (1=Occupied, 0=Empty) | MCU → App |
+| V2 | -- | Control Mode (0=Auto, 1=Manual) | Bi-directional |
+| V3 | GPIO 16 \[D0\] | Master Relay Isolation Kill-switch | App → MCU |
+| V4 | GPIO 14 \[D5\] | Relay 1: Lamp 1 (Active Low) | App → MCU |
+| V5 | GPIO 12 \[D6\] | Relay 2: Lamp 2 (Active Low) | App → MCU |
+| V6 | GPIO 13 \[D7\] | Relay 3: Lamp 3 (Active Low) | App → MCU |
+| V7 | GPIO 15 \[D8\] | Relay 4: Lamp 4 (Active Low) | App → MCU |
+| V8 | GPIO 16 \[D0\] | Relay 5: Ceiling Fan 1 (Active Low) | App → MCU |
+
+### NodeMCU ESP8266 Hardware GPIO Pinout
+
+Physical terminal wiring diagram
+
+memory
+
+| NodeMCU Pin | ESP GPIO | Hardware Connection | Logic Type |
+| --- | --- | --- | --- |
+| D1 | GPIO 5 | IR Sensor 1 (Entrance) | Active LOW / Interrupt |
+| D2 | GPIO 4 | IR Sensor 2 (Exit) | Active LOW / Interrupt |
+| D5 | GPIO 14 | Relay IN1 (Lamp 1 Row A) | 5V Optocoupler Active Low |
+| D6 | GPIO 12 | Relay IN2 (Lamp 2 Row B) | 5V Optocoupler Active Low |
+| D7 | GPIO 13 | Relay IN3 (Lamp 3 Row C) | 5V Optocoupler Active Low |
+| D8 | GPIO 15 | Relay IN4 (Lamp 4 Row D) | 5V Optocoupler Active Low |
+| D0 | GPIO 16 | Relay IN5 (Ceiling Fan 1) | 5V Optocoupler Active Low |
+| D0 | GPIO 16 | Master Isolation Contactor | Normally Closed Safety |
+
+vpn_key
+
+### ESP8266 Cloud Auth Instructions
+
+To pair with your physical NodeMCU board, flash using Arduino IDE with the official Blynk library:
+
+#define BLYNK_TEMPLATE_ID "TMPL_LAB101"\
+#define BLYNK_DEVICE_NAME "SmartClassroomES"\
+#define BLYNK_AUTH_TOKEN "BLYNK_DEMO_TOKEN_7X9A"
+
+[dashboardDashboard](#dashboard)[tuneControls](#controls)[boltEnergy](#energy)[historyHistory](#history)[settingsSettings](#connect)
+
+lightbulb
+
+**Lumi**Your smart classroom guide
