@@ -1,0 +1,1505 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;700&amp;family=Atkinson+Hyperlegible+Next:wght@400;500;700&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#161216;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com/3.4.17?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"error-container": "#93000a", "on-tertiary": "#472a00", "tertiary-container": "#e29100", tertiary: "#ffb95f", "surface-container-low": "#1e1a1e", "on-primary": "#003824", "surface-variant": "#383337", "on-surface": "#e9e0e5", background: "#161216", "primary-fixed-dim": "#4edea3", "inverse-primary": "#006c49", primary: "#4edea3", "on-secondary-fixed-variant": "#004e5c", "primary-container": "#10b981", surface: "#161216", "on-primary-fixed-variant": "#005236", "surface-bright": "#3c383c", "tertiary-fixed-dim": "#ffb95f", outline: "#86948a", secondary: "#4cd7f6", "surface-dim": "#161216", "surface-container": "#221e22", "surface-container-lowest": "#100d10", "secondary-fixed": "#acedff", "on-error-container": "#ffdad6", "surface-container-highest": "#383337", "on-primary-fixed": "#002113", "secondary-fixed-dim": "#4cd7f6", "tertiary-fixed": "#ffddb8", "surface-tint": "#4edea3", "on-primary-container": "#00422b", "outline-variant": "#3c4a42", "inverse-on-surface": "#332f33", "inverse-surface": "#e9e0e5", "on-tertiary-fixed-variant": "#653e00", "on-secondary": "#003640", "on-secondary-container": "#00424e", "on-surface-variant": "#bbcabf", error: "#ffb4ab", "on-error": "#690005", "primary-fixed": "#6ffbbe", "on-background": "#e9e0e5", "surface-container-high": "#2d292c", "on-tertiary-container": "#523200", "on-tertiary-fixed": "#2a1700", "secondary-container": "#03b5d3", "on-secondary-fixed": "#001f26"}, borderRadius: {DEFAULT: "1rem", lg: "2rem", xl: "3rem", full: "9999px"}, spacing: {"gutter-mobile": "0.75rem", "space-xl": "2rem", margin: "1.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem", gutter: "1rem", "margin-mobile": "1rem", "space-md": "1rem", "space-sm": "0.5rem"}, fontFamily: {"headline-lg-mobile": ["Bodoni Moda"], "label-lg": ["Inter"], display: ["Bodoni Moda"], "body-lg": ["Atkinson Hyperlegible Next"], "headline-sm": ["Bodoni Moda"], "title-md": ["Bodoni Moda"], "headline-md": ["Bodoni Moda"], "body-sm": ["Atkinson Hyperlegible Next"], "body-md": ["Atkinson Hyperlegible Next"], "headline-lg": ["Bodoni Moda"], "metric-num": ["Bodoni Moda"], "label-sm": ["Inter"], headline: ["Bodoni Moda"], body: ["Atkinson Hyperlegible Next"], label: ["Inter"]}, fontSize: {"headline-lg-mobile": ["28px", {lineHeight: "36px", letterSpacing: "-0.01em", fontWeight: "600"}], "label-lg": ["14px", {lineHeight: "20px", letterSpacing: "0.01em", fontWeight: "500"}], display: ["48px", {lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "700"}], "body-lg": ["16px", {lineHeight: "24px", letterSpacing: "0", fontWeight: "400"}], "headline-sm": ["20px", {lineHeight: "28px", letterSpacing: "0", fontWeight: "600"}], "title-md": ["16px", {lineHeight: "24px", letterSpacing: "0", fontWeight: "600"}], "headline-md": ["24px", {lineHeight: "32px", letterSpacing: "-0.01em", fontWeight: "600"}], "body-sm": ["12px", {lineHeight: "16px", letterSpacing: "0.01em", fontWeight: "400"}], "body-md": ["14px", {lineHeight: "20px", letterSpacing: "0", fontWeight: "400"}], "headline-lg": ["36px", {lineHeight: "44px", letterSpacing: "-0.015em", fontWeight: "600"}], "metric-num": ["28px", {lineHeight: "32px", letterSpacing: "-0.02em", fontWeight: "700"}], "label-sm": ["11px", {lineHeight: "14px", letterSpacing: "0.04em", fontWeight: "600"}]}}}};</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style id="pixelTheme">
+body{background-image:linear-gradient(#ffffff09 1px,transparent 1px),linear-gradient(90deg,#ffffff09 1px,transparent 1px);background-size:8px 8px}
+body::before{content:"";position:fixed;left:0;top:0;width:3px;height:3px;z-index:-1;pointer-events:none;background:#4edea3;box-shadow:40px 80px #4cd7f6,150px 210px #ffb95f,310px 100px #4edea3,230px 380px #4cd7f6,70px 520px #ffb95f,340px 640px #4edea3,160px 720px #4cd7f6,280px 260px #ffb95f;animation:pxTwinkle 1.6s steps(2) infinite}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:70;background:repeating-linear-gradient(transparent 0 3px,#0000000f 3px 4px)}
+.font-display{text-shadow:4px 4px 0 #004d33}
+.font-display.pxpop{animation:pxPop .3s steps(3)}
+.rounded-xl.bg-surface-container-low{border-radius:6px!important;border:2px solid #3c4a42;box-shadow:4px 4px 0 #000b}
+#btnSimEntry,#btnSimExit,#btnResetDemo,#btnToggleMode,#btnSetDemoMode,#btnSetLiveBlynkMode{border-radius:6px!important;border:2px solid #000;box-shadow:0 4px 0 #000!important;transition:none!important}
+#btnSimEntry:active,#btnSimExit:active,#btnResetDemo:active,#btnToggleMode:active{transform:translateY(4px);box-shadow:0 0 0 #000!important}
+.animate-spin{animation:pxSpin .6s steps(8) infinite!important}
+nav a[aria-current=page]{text-shadow:0 0 0 #4edea3;animation:pxBlink 1.2s steps(2) infinite}
+#pxScene{border:2px solid #3c4a42;border-radius:6px;box-shadow:4px 4px 0 #000b;background:#1b1530;overflow:hidden;margin-bottom:12px}
+#pxScene svg{display:block;width:100%;height:auto;image-rendering:pixelated;shape-rendering:crispEdges}
+#pxScene text{font-family:"Atkinson Hyperlegible Next",Inter,system-ui,sans-serif;font-weight:700}
+.pxbob{animation:pxBob 1s steps(2) infinite}
+.pxwalk{animation:pxIn 1.5s steps(14) forwards}.pxwalk.out{animation-name:pxOut}
+.pxfa{animation:pxFa .3s steps(1) infinite}.pxfb{opacity:0;animation:pxFb .3s steps(1) infinite}
+.pxcone{animation:pxFlick .7s steps(1) 1}
+.pxir{animation:pxBlink .8s steps(2) infinite}
+@keyframes pxTwinkle{50%{opacity:.2}}
+@keyframes pxPop{0%{transform:translateY(-8px)}100%{transform:none}}
+@keyframes pxSpin{to{transform:rotate(360deg)}}
+@keyframes pxBlink{50%{opacity:.55}}
+@keyframes pxBob{50%{transform:translateY(-1px)}}
+@keyframes pxIn{to{transform:translateX(46px);opacity:0}}
+@keyframes pxOut{from{transform:translateX(46px)}to{transform:translateX(0);opacity:0}}
+@keyframes pxFa{0%{opacity:1}50%{opacity:0}}
+@keyframes pxFb{0%{opacity:0}50%{opacity:1}}
+@keyframes pxFlick{0%{opacity:0}20%{opacity:1}40%{opacity:0}60%{opacity:1}}
+#lumiPanel,#lumiFab{border-radius:6px!important;border:2px solid #4edea3}#lumiFab{box-shadow:0 4px 0 #000!important}
+@media (prefers-reduced-motion:reduce){*,*::before{animation:none!important}.pxfb{opacity:0}}
+</style>
+</head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.18)]"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-sm"><div class="flex flex-col min-w-0 flex-1"><div class="flex items-center gap-space-xs"><span class="inline-flex items-center px-1.5 py-0.5 rounded-full bg-surface-container-high text-secondary font-label-sm text-label-sm truncate">Room 101 · Smart Energy Lab</span><span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded-full bg-primary-container/15 text-primary font-label-sm text-label-sm shrink-0" id="headerConnectionBadge"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" id="headerConnectionDot"></span><span id="headerConnectionText">Demo · device not linked</span></span></div><h1 class="font-title-md text-title-md text-on-surface font-semibold truncate tracking-tight" id="headerPageTitle">Dashboard</h1></div><div class="flex items-center gap-space-xs shrink-0"><button aria-label="Notifications" class="min-w-[44px] min-h-[44px] rounded-lg flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors relative" id="headerNotificationBtn"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-tertiary shadow-[0_0_8px_rgba(245,158,11,0.5)]"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center cursor-pointer" id="headerUserAvatar"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex-1 w-full pt-16 pb-24 bg-surface flex flex-col"><div class="flex flex-col w-full text-on-surface">
+<!-- Micro Toast Notification Element -->
+<div class="fixed top-20 left-1/2 -translate-x-1/2 z-[70] transition-all duration-300 opacity-0 pointer-events-none translate-y-[-8px]" id="toastNotification">
+<div class="px-space-md py-1.5 rounded-full bg-surface-container-highest/95 backdrop-blur-md shadow-xl flex items-center gap-space-xs text-on-surface">
+<span class="material-symbols-outlined text-[16px] text-primary" id="toastIcon">sensors</span>
+<span class="font-label-sm text-label-sm font-medium tracking-wide" id="toastText">Telemetry Synced</span>
+</div>
+</div>
+<!-- ======================= VIEW 1: DASHBOARD ======================= -->
+<div class="view-panel flex flex-col w-full" id="view-dashboard">
+<!-- Top Status & NodeMCU Telemetry Pill Bar -->
+<section class="px-margin-mobile pt-space-sm pb-space-xs flex flex-col gap-space-xs">
+<div class="flex items-center justify-between gap-space-xs">
+<!-- Demo Active Mode Badge with Tooltip Hook -->
+<div class="group relative flex items-center">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-container/20 text-tertiary shadow-[0_0_12px_rgba(245,158,11,0.25)]" id="telemetryModeBadge">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-ping" id="telemetryModePing"></span>
+<span class="font-label-sm text-label-sm font-semibold tracking-wider uppercase" id="telemetryModeLabel">Demo Mode Active</span>
+</div>
+<div class="absolute top-full left-0 mt-1 hidden group-hover:flex z-40 px-2 py-1 bg-surface-container-highest text-on-surface text-[10px] rounded shadow-md whitespace-nowrap">
+            Simulated NodeMCU ESP8266 telemetry
+          </div>
+</div>
+<!-- Live Connectivity Metric -->
+<div class="flex items-center gap-1.5 px-2 py-1 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[14px] text-secondary">wifi</span>
+<span id="rssiMetric">Wi-Fi: demo</span>
+<span class="text-outline-variant">·</span>
+<span class="text-primary font-medium" id="syncLatency">Simulated</span>
+</div>
+</div>
+<!-- Live IR Trigger Banner -->
+<div class="w-full bg-surface-container-low/90 backdrop-blur-md px-3 py-1.5 rounded-lg flex items-center justify-between shadow-sm">
+<div class="flex items-center gap-2 min-w-0">
+<span class="relative flex h-2 w-2 shrink-0">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+</span>
+<p class="font-label-sm text-label-sm text-on-surface-variant truncate" id="recentEventText">
+            Last Event: <span class="text-on-surface font-medium">Demo ready</span>: tap Simulate entry
+          </p>
+</div>
+<span class="font-label-sm text-label-sm text-secondary px-1.5 py-0.5 rounded bg-surface-container-high shrink-0">ESP-V0</span>
+</div>
+</section>
+<!-- Hero Occupancy Monitor Card -->
+<section class="px-margin-mobile py-space-xs">
+<div class="w-full rounded-xl p-space-md bg-surface-container-low shadow-md relative overflow-hidden">
+<!-- Glow ambient background -->
+<div class="absolute -right-12 -top-12 w-44 h-44 rounded-full bg-primary/10 blur-2xl pointer-events-none transition-all duration-700" id="occupancyAmbientGlow"></div>
+<div class="flex items-start justify-between relative z-10">
+<div>
+<div class="flex items-center gap-1.5 mb-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Live Classroom Census</span>
+<span class="material-symbols-outlined text-[14px] text-on-surface-variant">group</span>
+</div>
+<!-- Hero Count Display -->
+<div class="flex items-baseline gap-2">
+<span class="font-display text-display text-primary tracking-tight transition-all duration-300 drop-shadow-[0_0_12px_rgba(78,222,163,0.35)]" id="studentCountDisplay">3</span>
+<span class="font-title-md text-title-md text-on-surface-variant">Students in Lab</span>
+</div>
+</div>
+<!-- Occupancy State Pill -->
+<div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-container/20 text-primary shadow-[0_0_16px_rgba(16,185,129,0.3)] transition-all duration-500" id="occupancyStateBadge">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-pulse" id="occupancyDot"></span>
+<span class="font-label-sm text-label-sm font-bold tracking-wider" id="occupancyText">OCCUPIED</span>
+</div>
+</div>
+<!-- Mode & Status footer inside hero -->
+<div class="mt-space-md pt-space-xs flex items-center justify-between relative z-10 text-on-surface-variant">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-secondary" id="modeIcon">smart_toy</span>
+<span class="font-body-sm text-body-sm" id="modeStatusText">
+<strong class="text-on-surface font-semibold">Auto Mode:</strong> Occupancy Driven
+            </span>
+</div>
+<div class="flex items-center gap-1 font-body-sm text-body-sm text-primary">
+<span class="material-symbols-outlined text-[15px]">bolt</span>
+<span id="heroActiveWattage">190 W Active</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Presentation Demo Dock (Interactive Hardware Simulator) -->
+<section class="px-margin-mobile py-space-xs">
+<div class="w-full rounded-xl bg-surface-container-high/90 p-space-sm shadow-md">
+<div class="flex items-center justify-between pb-space-xs mb-space-xs">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-tertiary">developer_board</span>
+<h2 class="font-label-sm text-label-sm uppercase tracking-wider font-semibold text-on-surface">Presentation Hardware Simulator</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tap to trigger IR pins</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<!-- Simulate Entry Button -->
+<button class="w-full min-h-[48px] px-space-sm py-2 rounded-lg bg-primary text-on-primary font-title-md text-title-md flex items-center justify-center gap-1.5 active:scale-95 transition-transform shadow-[0_0_14px_rgba(78,222,163,0.35)]" id="btnSimEntry">
+<span class="material-symbols-outlined text-[20px]">person_add</span>
+<span>Entry (+1) <span class="font-label-sm opacity-90">[IR1]</span></span>
+</button>
+<!-- Simulate Exit Button -->
+<button class="w-full min-h-[48px] px-space-sm py-2 rounded-lg bg-surface-variant text-on-surface hover:text-tertiary font-title-md text-title-md flex items-center justify-center gap-1.5 active:scale-95 transition-transform shadow-sm" id="btnSimExit">
+<span class="material-symbols-outlined text-[20px] text-tertiary">person_remove</span>
+<span>Exit (-1) <span class="font-label-sm opacity-90">[IR2]</span></span>
+</button>
+</div>
+<div class="grid grid-cols-2 gap-space-xs mt-space-xs">
+<!-- Clear / Reset Button -->
+<button class="min-h-[40px] px-space-sm rounded-lg bg-surface-container text-on-surface-variant hover:text-error text-body-sm font-body-sm flex items-center justify-center gap-1 transition-colors" id="btnResetDemo">
+<span class="material-symbols-outlined text-[16px]">restart_alt</span>
+<span>Reset Lab (0)</span>
+</button>
+<!-- Mode Toggle Button -->
+<button class="min-h-[40px] px-space-sm rounded-lg bg-surface-container text-secondary text-body-sm font-body-sm flex items-center justify-center gap-1 transition-colors" id="btnToggleMode">
+<span class="material-symbols-outlined text-[16px]" id="btnModeIcon">toggle_on</span>
+<span id="btnModeText">Switch to Manual</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Live Appliance State Visualization Grid -->
+<section class="px-margin-mobile py-space-xs">
+<div class="flex items-center justify-between mb-space-xs">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[18px] text-secondary">power</span>
+<h2 class="font-title-md text-title-md text-on-surface font-semibold">Active Appliance Telemetry</h2>
+</div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+<span id="applianceLoadCounter">4/5 Devices ON (190 W)</span>
+</div>
+</div>
+<div id="pxScene" role="img" aria-label="Pixel-art classroom showing lamps, fan and students"></div>
+<!-- 4 Appliance Bento Grid (4 Lamps, 1 Fan) -->
+<div class="grid grid-cols-2 gap-space-sm">
+<!-- Lamp 1 -->
+<div class="rounded-xl p-space-sm bg-surface-container-low transition-all duration-300 relative overflow-hidden" id="cardLamp1">
+<div class="absolute -right-4 -top-4 w-20 h-20 rounded-full bg-tertiary/20 blur-xl pointer-events-none" id="glowLamp1"></div>
+<div class="flex items-center justify-between mb-2 relative z-10">
+<div class="w-9 h-9 rounded-lg bg-tertiary-container/30 text-tertiary flex items-center justify-center shadow-[0_0_12px_rgba(245,158,11,0.35)] transition-all" id="iconBoxLamp1">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full bg-primary/15 text-primary" id="badgeLamp1">ON</span>
+</div>
+<div class="relative z-10">
+<p class="font-title-md text-title-md text-on-surface font-semibold">Lamp 01 (Row A)</p>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+<span>Relay V4 · GPIO 14</span>
+<span class="text-tertiary font-medium" id="cardLamp1Watt">20 W</span>
+</div>
+</div>
+</div>
+<!-- Lamp 2 -->
+<div class="rounded-xl p-space-sm bg-surface-container-low transition-all duration-300 relative overflow-hidden" id="cardLamp2">
+<div class="absolute -right-4 -top-4 w-20 h-20 rounded-full bg-tertiary/20 blur-xl pointer-events-none" id="glowLamp2"></div>
+<div class="flex items-center justify-between mb-2 relative z-10">
+<div class="w-9 h-9 rounded-lg bg-tertiary-container/30 text-tertiary flex items-center justify-center shadow-[0_0_12px_rgba(245,158,11,0.35)] transition-all" id="iconBoxLamp2">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full bg-primary/15 text-primary" id="badgeLamp2">ON</span>
+</div>
+<div class="relative z-10">
+<p class="font-title-md text-title-md text-on-surface font-semibold">Lamp 02 (Row B)</p>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+<span>Relay V5 · GPIO 12</span>
+<span class="text-tertiary font-medium" id="cardLamp2Watt">20 W</span>
+</div>
+</div>
+</div>
+<!-- Lamp 3 -->
+<div class="rounded-xl p-space-sm bg-surface-container-low transition-all duration-300 relative overflow-hidden" id="cardLamp3">
+<div class="absolute -right-4 -top-4 w-20 h-20 rounded-full bg-tertiary/20 blur-xl pointer-events-none" id="glowLamp3"></div>
+<div class="flex items-center justify-between mb-2 relative z-10">
+<div class="w-9 h-9 rounded-lg bg-tertiary-container/30 text-tertiary flex items-center justify-center shadow-[0_0_12px_rgba(245,158,11,0.35)] transition-all" id="iconBoxLamp3">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full bg-primary/15 text-primary" id="badgeLamp3">ON</span>
+</div>
+<div class="relative z-10">
+<p class="font-title-md text-title-md text-on-surface font-semibold">Lamp 03 (Row C)</p>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+<span>Relay V6 · GPIO 13</span>
+<span class="text-tertiary font-medium" id="cardLamp3Watt">20 W</span>
+</div>
+</div>
+</div>
+<!-- Lamp 4 -->
+<div class="rounded-xl p-space-sm bg-surface-container-low transition-all duration-300 relative overflow-hidden" id="cardLamp4">
+<div class="absolute -right-4 -top-4 w-20 h-20 rounded-full bg-tertiary/20 blur-xl pointer-events-none" id="glowLamp4"></div>
+<div class="flex items-center justify-between mb-2 relative z-10">
+<div class="w-9 h-9 rounded-lg bg-tertiary-container/30 text-tertiary flex items-center justify-center shadow-[0_0_12px_rgba(245,158,11,0.35)] transition-all" id="iconBoxLamp4">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">lightbulb</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full bg-primary/15 text-primary" id="badgeLamp4">ON</span>
+</div>
+<div class="relative z-10">
+<p class="font-title-md text-title-md text-on-surface font-semibold">Lamp 04 (Row D)</p>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+<span>Relay V7 · GPIO 15</span>
+<span class="text-tertiary font-medium" id="cardLamp4Watt">20 W</span>
+</div>
+</div>
+</div>
+<!-- Fan 1 -->
+<div class="rounded-xl p-space-sm bg-surface-container-low transition-all duration-300 relative overflow-hidden col-span-2" id="cardFan1">
+<div class="absolute -right-4 -top-4 w-20 h-20 rounded-full bg-secondary/15 blur-xl pointer-events-none" id="glowFan1"></div>
+<div class="flex items-center justify-between mb-2 relative z-10">
+<div class="w-9 h-9 rounded-lg bg-secondary-container/30 text-secondary flex items-center justify-center shadow-[0_0_12px_rgba(76,215,246,0.35)]" id="iconBoxFan1">
+<svg class="w-5 h-5 animate-spin text-secondary transition-all" fill="currentColor" id="svgFan1" style="animation-duration: 0.7s;" viewbox="0 0 24 24">
+<path d="M12 11c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0-9C9.5 2 7.8 4 8 6.5c.2 2.1 1.7 3.8 3.8 4 .1-.8.4-1.5.9-2.1L12.5 3c-.2-.6-.3-.7-.5-1zm7.8 7.3c-.6-.7-1.6-.9-2.4-.6l-4.9 2.1c.6.5 1.1 1.1 1.3 1.9l4.8-1.5c1.9-.6 2.5-2.7 1.2-3.9zm-8.3 8.3c-.6-.5-1.1-1.1-1.3-1.9l-4.8 1.5c-1.9.6-2.5 2.7-1.2 3.9.6.7 1.6.9 2.4.6l4.9-2.1z"></path>
+</svg>
+</div>
+<span class="font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full bg-primary/15 text-primary" id="badgeFan1">ON</span>
+</div>
+<div class="relative z-10">
+<p class="font-title-md text-title-md text-on-surface font-semibold">Ceiling Fan 01</p>
+<div class="flex items-center justify-between text-on-surface-variant font-body-sm text-body-sm mt-0.5">
+<span>Relay V8 · GPIO 16</span>
+<span class="text-secondary font-medium" id="cardFan1Watt">75 W</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quick Relay Action shortcut card in Dashboard -->
+<section class="px-margin-mobile py-space-xs">
+<div class="rounded-xl p-space-sm bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px] text-primary">tune</span>
+<div>
+<p class="font-label-sm text-label-sm font-semibold text-on-surface">Quick Relay Overview</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">5 Active Channels · Optocoupler Bank</p>
+</div>
+</div>
+<button class="px-3 py-1.5 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest text-label-sm font-label-sm font-medium flex items-center gap-1 transition-colors" onclick="switchNavTab('controls')">
+<span>Open Controls</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+</section>
+</div>
+<!-- ======================= VIEW 2: CONTROLS ======================= -->
+<div class="view-panel hidden flex flex-col w-full px-margin-mobile py-space-xs gap-space-sm" id="view-controls">
+<!-- Mode Override Banner & Vacancy Timer -->
+<div class="rounded-xl p-space-md bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface">Automation Override Center</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Switch between sensor-driven automation and manual pins</p>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm">Blynk V2</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<!-- Auto Mode Selector Card -->
+<button class="p-3 rounded-lg border flex flex-col gap-1 text-left transition-all border-primary bg-primary/10 text-on-surface" id="btnSelectAutoMode">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-[20px] text-primary">smart_toy</span>
+<span class="w-2 h-2 rounded-full bg-primary" id="autoModeRadioDot"></span>
+</div>
+<p class="font-title-md text-title-md font-semibold">Automatic</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">IR sensors govern relays</p>
+</button>
+<!-- Manual Override Selector Card -->
+<button class="p-3 rounded-lg border border-surface-container-high bg-surface-container/60 flex flex-col gap-1 text-left transition-all text-on-surface hover:border-tertiary" id="btnSelectManualMode">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-[20px] text-tertiary">handyman</span>
+<span class="w-2 h-2 rounded-full bg-outline-variant" id="manualModeRadioDot"></span>
+</div>
+<p class="font-title-md text-title-md font-semibold">Manual</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Direct switch overrides</p>
+</button>
+</div>
+<!-- Vacancy Countdown Bar -->
+<div class="p-2.5 rounded-lg bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[18px]">timer</span>
+<div>
+<p class="font-label-sm text-label-sm font-medium text-on-surface">Vacancy Timeout Delay</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Auto shut-off when count reaches 0</p>
+</div>
+</div>
+<div class="flex items-center gap-1 font-label-sm text-label-sm bg-surface-container-high px-2 py-1 rounded text-primary font-mono" id="vacancyTimerDisplay">
+        Instant (0s delay)
+      </div>
+</div>
+</div>
+<!-- Physical Relay Bank Override Card -->
+<div class="rounded-xl p-space-md bg-surface-container-low flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface">Physical Relay Bank Override</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Optocoupler 4-Channel Active Low 5V Module</p>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-secondary font-label-sm text-label-sm">Blynk V3-V7</span>
+</div>
+<!-- Master Power Control -->
+<div class="p-space-sm rounded-lg bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-8 h-8 rounded-lg bg-primary-container/20 text-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">power_settings_new</span>
+</div>
+<div>
+<p class="font-title-md text-title-md font-semibold text-on-surface">Master Relay Cutoff</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Virtual Pin V3 · Emergency Kill-switch</p>
+</div>
+</div>
+<button class="relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full bg-primary p-0.5 transition-colors duration-200" id="toggleMasterSwitch2">
+<span class="pointer-events-none inline-block h-6 w-6 translate-x-5 transform rounded-full bg-on-primary shadow ring-0 transition duration-200" id="masterKnob2"></span>
+</button>
+</div>
+<!-- Individual Device Toggles with Pending/Confirmed State Chips -->
+<div class="flex flex-col gap-space-xs">
+<!-- Lamp 1 Relay Row -->
+<div class="flex items-center justify-between py-2 px-space-xs border-b border-surface-container-high/60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">lightbulb</span>
+<div>
+<div class="flex items-center gap-1.5">
+<p class="font-body-md text-body-md text-on-surface font-medium">Relay 1: Lamp 1 (<span id="ctrlLamp1WText">20W</span>)</p>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-primary/10 text-primary font-medium" id="chipR1">CONFIRMED</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">GPIO 14 [D5] · Active Low</p>
+</div>
+</div>
+<button class="px-3 py-1 rounded bg-primary/20 text-primary text-label-sm font-label-sm font-semibold active:scale-95 transition-all" id="toggleR1">
+          CLOSED (ON)
+        </button>
+</div>
+<!-- Lamp 2 Relay Row -->
+<div class="flex items-center justify-between py-2 px-space-xs border-b border-surface-container-high/60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">lightbulb</span>
+<div>
+<div class="flex items-center gap-1.5">
+<p class="font-body-md text-body-md text-on-surface font-medium">Relay 2: Lamp 2 (<span id="ctrlLamp2WText">20W</span>)</p>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-primary/10 text-primary font-medium" id="chipR2">CONFIRMED</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">GPIO 12 [D6] · Active Low</p>
+</div>
+</div>
+<button class="px-3 py-1 rounded bg-primary/20 text-primary text-label-sm font-label-sm font-semibold active:scale-95 transition-all" id="toggleR2">
+          CLOSED (ON)
+        </button>
+</div>
+<!-- Lamp 3 Relay Row -->
+<div class="flex items-center justify-between py-2 px-space-xs border-b border-surface-container-high/60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">lightbulb</span>
+<div>
+<div class="flex items-center gap-1.5">
+<p class="font-body-md text-body-md text-on-surface font-medium">Relay 3: Lamp 3 (<span id="ctrlLamp3WText">20W</span>)</p>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-primary/10 text-primary font-medium" id="chipR3">CONFIRMED</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">GPIO 13 [D7] · Active Low</p>
+</div>
+</div>
+<button class="px-3 py-1 rounded bg-primary/20 text-primary text-label-sm font-label-sm font-semibold active:scale-95 transition-all" id="toggleR3">
+          CLOSED (ON)
+        </button>
+</div>
+<!-- Lamp 4 Relay Row -->
+<div class="flex items-center justify-between py-2 px-space-xs border-b border-surface-container-high/60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-[20px]">lightbulb</span>
+<div>
+<div class="flex items-center gap-1.5">
+<p class="font-body-md text-body-md text-on-surface font-medium">Relay 4: Lamp 4 (<span id="ctrlLamp4WText">20W</span>)</p>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-primary/10 text-primary font-medium" id="chipR4">CONFIRMED</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">GPIO 15 [D8] · Active Low</p>
+</div>
+</div>
+<button class="px-3 py-1 rounded bg-primary/20 text-primary text-label-sm font-label-sm font-semibold active:scale-95 transition-all" id="toggleR4">
+          CLOSED (ON)
+        </button>
+</div>
+<!-- Fan 1 Relay Row -->
+<div class="flex items-center justify-between py-2 px-space-xs border-b border-surface-container-high/60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">mode_fan</span>
+<div>
+<div class="flex items-center gap-1.5">
+<p class="font-body-md text-body-md text-on-surface font-medium">Relay 5: Fan 1 (<span id="ctrlFan1WText">75W</span>)</p>
+<span class="px-1.5 py-0.2 rounded text-[10px] bg-primary/10 text-primary font-medium" id="chipR5">CONFIRMED</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">GPIO 16 [D0] · Active Low</p>
+</div>
+</div>
+<button class="px-3 py-1 rounded bg-primary/20 text-primary text-label-sm font-label-sm font-semibold active:scale-95 transition-all" id="toggleR5">
+          CLOSED (ON)
+        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- ======================= VIEW 3: ENERGY ======================= -->
+<div class="view-panel hidden flex flex-col w-full px-margin-mobile py-space-xs gap-space-sm" id="view-energy">
+<!-- Disclaimer Notice Badge -->
+<div class="px-3 py-2 rounded-lg bg-surface-container-low border border-outline-variant/30 flex items-start gap-2">
+<span class="material-symbols-outlined text-tertiary text-[18px] shrink-0 mt-0.5">info</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+<strong class="text-on-surface">Calculated estimates based on relay run-time (No physical meter IC attached).</strong> NodeMCU ESP8266 calculates power mathematically using specified appliance loads.
+    </p>
+</div>
+<!-- Live Power Card with Radial Gauge Indicator -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Active Classroom Load</p>
+<div class="flex items-baseline gap-1 mt-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-secondary font-bold" id="activeWattMath">190</span>
+<span class="font-title-md text-title-md text-on-surface">Watts</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1" id="energyBreakdownText">Lamps (40W) + Fans (150W)</p>
+</div>
+<!-- SVG Mini Dial Gauge -->
+<div class="relative w-20 h-20 flex items-center justify-center">
+<svg class="w-20 h-20 -rotate-90" viewbox="0 0 36 36">
+<path class="text-surface-container-high" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="currentColor" stroke-width="3.5"></path>
+<path class="text-primary transition-all duration-500" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" id="energyGaugeStroke" stroke="currentColor" stroke-dasharray="100, 100" stroke-width="3.5"></path>
+</svg>
+<span class="absolute font-label-sm text-label-sm font-bold text-on-surface" id="gaugePercent">100%</span>
+</div>
+</div>
+<!-- Customizable Wattage Parameters Form -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface">Wattage &amp; Schedule Config</h3>
+<span class="font-label-sm text-label-sm text-secondary">Dynamic Recalculation</span>
+</div>
+<div class="grid grid-cols-3 gap-2">
+<!-- Lamp Wattage Input -->
+<div class="p-2 rounded-lg bg-surface-container flex flex-col gap-1">
+<label class="font-label-sm text-[10px] uppercase text-on-surface-variant" for="cfgLampW">Lamp (ea)</label>
+<div class="flex items-center gap-1">
+<input class="w-full bg-surface-container-high rounded px-1.5 py-0.5 text-center font-title-md text-title-md text-primary font-bold focus:outline-none" id="cfgLampW" max="100" min="5" type="number" value="20"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">W</span>
+</div>
+</div>
+<!-- Fan Wattage Input -->
+<div class="p-2 rounded-lg bg-surface-container flex flex-col gap-1">
+<label class="font-label-sm text-[10px] uppercase text-on-surface-variant" for="cfgFanW">Fan (ea)</label>
+<div class="flex items-center gap-1">
+<input class="w-full bg-surface-container-high rounded px-1.5 py-0.5 text-center font-title-md text-title-md text-secondary font-bold focus:outline-none" id="cfgFanW" max="250" min="20" type="number" value="75"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">W</span>
+</div>
+</div>
+<!-- Lab Hours Input -->
+<div class="p-2 rounded-lg bg-surface-container flex flex-col gap-1">
+<label class="font-label-sm text-[10px] uppercase text-on-surface-variant" for="cfgLabHours">Lab Hours</label>
+<div class="flex items-center gap-1">
+<input class="w-full bg-surface-container-high rounded px-1.5 py-0.5 text-center font-title-md text-title-md text-tertiary font-bold focus:outline-none" id="cfgLabHours" max="24" min="1" type="number" value="8"/>
+<span class="font-body-sm text-body-sm text-on-surface-variant">h</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Projected Savings Breakdown -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm">
+<h3 class="font-title-md text-title-md font-semibold text-on-surface">Estimated Daily Savings vs Unmanaged Schedule</h3>
+<div class="grid grid-cols-2 gap-space-sm">
+<div class="p-space-sm rounded-lg bg-surface-container">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Unmanaged Baseline</p>
+<p class="font-metric-num text-metric-num text-error mt-1" id="energyBaselineKwh">1.52 <span class="font-body-sm text-body-sm">kWh</span></p>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="energyBaselineSub">Continuous ON (8 hrs)</p>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container">
+<p class="font-label-sm text-label-sm text-on-surface-variant">Smart IoT Managed</p>
+<p class="font-metric-num text-metric-num text-primary mt-1" id="energySmartKwh">0.68 <span class="font-body-sm text-body-sm">kWh</span></p>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="energySavingsPercent">55% Saved (Vacant cuts)</p>
+</div>
+</div>
+<div class="flex items-center justify-between p-2 rounded bg-surface-container text-body-sm font-body-sm">
+<span class="text-on-surface-variant">Projected Monthly Cost Avoidance:</span>
+<span class="text-primary font-bold" id="monthlyAvoidanceText">~18.48 kWh / room</span>
+</div>
+</div>
+</div>
+<!-- ======================= VIEW 4: HISTORY ======================= -->
+<div class="view-panel hidden flex flex-col w-full px-margin-mobile py-space-xs gap-space-xs" id="view-history">
+<p class="font-body-sm text-body-sm text-tertiary">Entries listed before you press a button are sample demo data.</p>
+<div class="rounded-xl p-space-md bg-surface-container-low">
+<div class="flex items-center justify-between mb-space-sm">
+<div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface">Sensor Event Chronicle</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Chronological hardware trigger buffer</p>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">Live Buffer</span>
+</div>
+<!-- Filter Tabs (All, Sensors, Relays, System) -->
+<div class="flex p-1 mb-space-sm rounded-lg bg-surface-container">
+<button class="log-filter-btn flex-1 py-1 text-center rounded text-label-sm font-medium transition-colors bg-surface-container-high text-primary shadow-sm" data-filter="all">All</button>
+<button class="log-filter-btn flex-1 py-1 text-center rounded text-label-sm font-medium transition-colors text-on-surface-variant hover:text-on-surface" data-filter="sensors">Sensors</button>
+<button class="log-filter-btn flex-1 py-1 text-center rounded text-label-sm font-medium transition-colors text-on-surface-variant hover:text-on-surface" data-filter="relays">Relays</button>
+<button class="log-filter-btn flex-1 py-1 text-center rounded text-label-sm font-medium transition-colors text-on-surface-variant hover:text-on-surface" data-filter="system">System</button>
+</div>
+<div class="flex flex-col gap-space-xs max-h-[460px] overflow-y-auto pr-1" id="eventLogContainer">
+<!-- Log Row 1 -->
+<div class="log-item p-2 rounded-lg bg-surface-container flex items-center justify-between" data-category="sensors">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary shrink-0"></span>
+<div>
+<p class="font-label-sm text-label-sm font-medium text-on-surface">IR1 Trigger: Student entered (Count: 3)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">10:42:15 AM · Pin D1 Rising Edge</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-primary px-1.5 py-0.5 rounded bg-primary/10 shrink-0">[Demo Data]</span>
+</div>
+<!-- Log Row 2 -->
+<div class="log-item p-2 rounded-lg bg-surface-container flex items-center justify-between" data-category="relays">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary shrink-0"></span>
+<div>
+<p class="font-label-sm text-label-sm font-medium text-on-surface">Relay Bank 1-4 Energized</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">10:39:10 AM · V4-V7 Set HIGH</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-secondary px-1.5 py-0.5 rounded bg-secondary/10 shrink-0">[Demo Data]</span>
+</div>
+<!-- Log Row 3 -->
+<div class="log-item p-2 rounded-lg bg-surface-container flex items-center justify-between" data-category="sensors">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary shrink-0"></span>
+<div>
+<p class="font-label-sm text-label-sm font-medium text-on-surface">IR1 Trigger: Student entered (Count: 2)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">10:38:40 AM · Pin D1 Rising Edge</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-primary px-1.5 py-0.5 rounded bg-primary/10 shrink-0">[Demo Data]</span>
+</div>
+<!-- Log Row 4 -->
+<div class="log-item p-2 rounded-lg bg-surface-container flex items-center justify-between" data-category="system">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-tertiary shrink-0"></span>
+<div>
+<p class="font-label-sm text-label-sm font-medium text-on-surface">Mode Initialized -&gt; Autonomous</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">10:35:00 AM · Virtual Pin V2 = 0</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary px-1.5 py-0.5 rounded bg-tertiary/10 shrink-0">[Demo Data]</span>
+</div>
+<!-- Log Row 5 -->
+<div class="log-item p-2 rounded-lg bg-surface-container flex items-center justify-between" data-category="sensors">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-primary shrink-0"></span>
+<div>
+<p class="font-label-sm text-label-sm font-medium text-on-surface">IR1 Trigger: First Student entered (Count: 1)</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">10:35:02 AM · Occupancy Switch -&gt; OCCUPIED</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-primary px-1.5 py-0.5 rounded bg-primary/10 shrink-0">[Demo Data]</span>
+</div>
+</div>
+</div>
+</div>
+<!-- ======================= VIEW 5: SETTINGS ======================= -->
+<div class="view-panel hidden flex flex-col w-full px-margin-mobile py-space-xs gap-space-sm" id="view-settings">
+<!-- Mode Switcher (Demo vs Live Blynk Sync) -->
+<div class="rounded-xl p-space-md bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface">Telemetry Mode Selection</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Toggle between live hardware polling and presentation simulator</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-[22px]">swap_horiz</span>
+</div>
+<div class="grid grid-cols-2 gap-space-xs">
+<button class="p-3 rounded-lg border flex flex-col gap-1 text-left transition-all border-tertiary bg-tertiary/10 text-on-surface" id="btnSetDemoMode">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-[20px] text-tertiary">developer_board</span>
+<span class="w-2 h-2 rounded-full bg-tertiary" id="demoModeRadioDot"></span>
+</div>
+<p class="font-title-md text-title-md font-semibold">Presentation Demo</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Simulated IR pins &amp; relays</p>
+</button>
+<button class="p-3 rounded-lg border border-surface-container-high bg-surface-container/60 flex flex-col gap-1 text-left transition-all text-on-surface hover:border-primary" id="btnSetLiveBlynkMode">
+<div class="flex items-center justify-between">
+<span class="material-symbols-outlined text-[20px] text-primary">cloud_sync</span>
+<span class="w-2 h-2 rounded-full bg-outline-variant" id="liveModeRadioDot"></span>
+</div>
+<p class="font-title-md text-title-md font-semibold">Live Blynk Sync</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">NodeMCU ESP8266 Cloud</p>
+</button>
+</div>
+<!-- MQTT / Blynk Connection Status Card -->
+<div class="p-2.5 rounded-lg bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">sensors</span>
+<div>
+<p class="font-label-sm text-label-sm font-medium text-on-surface">MQTT Broker &amp; Blynk 2.0 Webhook</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="settingsMqttDetail">No backend linked · Demo Mode</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold px-2 py-0.5 rounded-full bg-primary/15" id="settingsMqttPill">NOT LINKED</span>
+</div>
+</div>
+<!-- Virtual Pin datastream table (V0 to V7) -->
+<div class="rounded-xl p-space-md bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface">Blynk 2.0 Virtual Pin Mapping</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Virtual pin datastreams (V0 - V7)</p>
+</div>
+<span class="material-symbols-outlined text-secondary text-[22px]">hub</span>
+</div>
+<div class="w-full overflow-hidden rounded-lg bg-surface-container">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<tr>
+<th class="p-2">Pin</th>
+<th class="p-2">Hardware GPIO</th>
+<th class="p-2">Datastream Function</th>
+<th class="p-2">Direction</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/40 text-on-surface">
+<tr>
+<td class="p-2 font-mono text-primary font-semibold">V0</td>
+<td class="p-2 font-mono text-on-surface-variant">--</td>
+<td class="p-2">Student Counter (Int)</td>
+<td class="p-2 text-secondary">MCU → App</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-primary font-semibold">V1</td>
+<td class="p-2 font-mono text-on-surface-variant">--</td>
+<td class="p-2">Room State (1=Occupied, 0=Empty)</td>
+<td class="p-2 text-secondary">MCU → App</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-secondary font-semibold">V2</td>
+<td class="p-2 font-mono text-on-surface-variant">--</td>
+<td class="p-2">Control Mode (0=Auto, 1=Manual)</td>
+<td class="p-2 text-tertiary">Bi-directional</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-secondary font-semibold">V3</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 16 [D0]</td>
+<td class="p-2">Master Relay Isolation Kill-switch</td>
+<td class="p-2 text-primary">App → MCU</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-tertiary font-semibold">V4</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 14 [D5]</td>
+<td class="p-2">Relay 1: Lamp 1 (Active Low)</td>
+<td class="p-2 text-primary">App → MCU</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-tertiary font-semibold">V5</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 12 [D6]</td>
+<td class="p-2">Relay 2: Lamp 2 (Active Low)</td>
+<td class="p-2 text-primary">App → MCU</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-secondary font-semibold">V6</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 13 [D7]</td>
+<td class="p-2">Relay 3: Lamp 3 (Active Low)</td>
+<td class="p-2 text-primary">App → MCU</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-secondary font-semibold">V7</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 15 [D8]</td>
+<td class="p-2">Relay 4: Lamp 4 (Active Low)</td>
+<td class="p-2 text-primary">App → MCU</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-secondary font-semibold">V8</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 16 [D0]</td>
+<td class="p-2">Relay 5: Ceiling Fan 1 (Active Low)</td>
+<td class="p-2 text-primary">App → MCU</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Hardware GPIO Pinout Table (D1 to D8) -->
+<div class="rounded-xl p-space-md bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface">NodeMCU ESP8266 Hardware GPIO Pinout</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Physical terminal wiring diagram</p>
+</div>
+<span class="material-symbols-outlined text-tertiary text-[22px]">memory</span>
+</div>
+<div class="w-full overflow-hidden rounded-lg bg-surface-container">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm">
+<tr>
+<th class="p-2">NodeMCU Pin</th>
+<th class="p-2">ESP GPIO</th>
+<th class="p-2">Hardware Connection</th>
+<th class="p-2">Logic Type</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high/40 text-on-surface">
+<tr>
+<td class="p-2 font-mono text-primary">D1</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 5</td>
+<td class="p-2">IR Sensor 1 (Entrance)</td>
+<td class="p-2 text-secondary">Active LOW / Interrupt</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-primary">D2</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 4</td>
+<td class="p-2">IR Sensor 2 (Exit)</td>
+<td class="p-2 text-secondary">Active LOW / Interrupt</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-tertiary">D5</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 14</td>
+<td class="p-2">Relay IN1 (Lamp 1 Row A)</td>
+<td class="p-2 text-primary">5V Optocoupler Active Low</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-tertiary">D6</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 12</td>
+<td class="p-2">Relay IN2 (Lamp 2 Row B)</td>
+<td class="p-2 text-primary">5V Optocoupler Active Low</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-secondary">D7</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 13</td>
+<td class="p-2">Relay IN3 (Lamp 3 Row C)</td>
+<td class="p-2 text-primary">5V Optocoupler Active Low</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-secondary">D8</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 15</td>
+<td class="p-2">Relay IN4 (Lamp 4 Row D)</td>
+<td class="p-2 text-primary">5V Optocoupler Active Low</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-secondary">D0</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 16</td>
+<td class="p-2">Relay IN5 (Ceiling Fan 1)</td>
+<td class="p-2 text-primary">5V Optocoupler Active Low</td>
+</tr>
+<tr>
+<td class="p-2 font-mono text-error">D0</td>
+<td class="p-2 font-mono text-on-surface-variant">GPIO 16</td>
+<td class="p-2">Master Isolation Contactor</td>
+<td class="p-2 text-error">Normally Closed Safety</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Credentials Guide Card -->
+<div class="rounded-xl p-space-md bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">vpn_key</span>
+<h3 class="font-title-md text-title-md font-semibold text-on-surface">ESP8266 Cloud Auth Instructions</h3>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      To pair with your physical NodeMCU board, flash using Arduino IDE with the official Blynk library:
+    </p>
+<div class="p-2.5 rounded-lg bg-surface-container font-mono text-body-sm text-primary select-all overflow-x-auto">
+      #define BLYNK_TEMPLATE_ID "TMPL_LAB101"<br/>
+      #define BLYNK_DEVICE_NAME "SmartClassroomES"<br/>
+      #define BLYNK_AUTH_TOKEN "BLYNK_DEMO_TOKEN_7X9A"
+    </div>
+</div>
+</div>
+<!-- Interactive Client-side Script -->
+<script>
+    (function initSmartClassroom() {
+      // Core State
+      let studentCount = 3;
+      let isAutoMode = true;
+      let masterPower = true;
+      let isDemoMode = true;
+      
+      // Wattage settings
+      let lampWattage = 20;
+      let fanWattage = 75;
+      let labHours = 8;
+      window.getClassroomState = () => ({ studentCount, mode: isAutoMode ? 'auto' : 'manual', demoMode: isDemoMode, appliances: Object.assign({}, appliances), lampWattage, fanWattage, labHours });
+
+      let appliances = {
+        lamp1: true,
+        lamp2: true,
+        lamp3: true,
+        lamp4: true,
+        fan1: true
+      };
+
+      // Navigation Elements
+      const navLinks = { forEach: (fn) => document.querySelectorAll('nav a[data-path]').forEach(fn) };
+      const viewPanels = {
+        dashboard: document.getElementById('view-dashboard'),
+        controls: document.getElementById('view-controls'),
+        energy: document.getElementById('view-energy'),
+        history: document.getElementById('view-history'),
+        settings: document.getElementById('view-settings')
+      };
+      const headerTitle = document.getElementById('headerPageTitle');
+
+      // Top Header & Badge elements
+      const headerConnectionBadge = document.getElementById('headerConnectionBadge');
+      const headerConnectionDot = document.getElementById('headerConnectionDot');
+      const headerConnectionText = document.getElementById('headerConnectionText');
+      const telemetryModeBadge = document.getElementById('telemetryModeBadge');
+      const telemetryModePing = document.getElementById('telemetryModePing');
+      const telemetryModeLabel = document.getElementById('telemetryModeLabel');
+
+      // DOM Elements - Dashboard
+      const countEl = document.getElementById('studentCountDisplay');
+      const occBadge = document.getElementById('occupancyStateBadge');
+      const occText = document.getElementById('occupancyText');
+      const occDot = document.getElementById('occupancyDot');
+      const occGlow = document.getElementById('occupancyAmbientGlow');
+      const heroWatt = document.getElementById('heroActiveWattage');
+      const appCountLabel = document.getElementById('applianceLoadCounter');
+      const recentEventText = document.getElementById('recentEventText');
+      const toastEl = document.getElementById('toastNotification');
+      const toastText = document.getElementById('toastText');
+      const toastIcon = document.getElementById('toastIcon');
+
+      // Wattage labels on appliance cards
+      const cardLamp1Watt = document.getElementById('cardLamp1Watt');
+      const cardLamp2Watt = document.getElementById('cardLamp2Watt');
+      const cardLamp3Watt = document.getElementById('cardLamp3Watt');
+      const cardLamp4Watt = document.getElementById('cardLamp4Watt');
+      const cardFan1Watt = document.getElementById('cardFan1Watt');
+      const ctrlLamp1WText = document.getElementById('ctrlLamp1WText');
+      const ctrlLamp2WText = document.getElementById('ctrlLamp2WText');
+      const ctrlLamp3WText = document.getElementById('ctrlLamp3WText');
+      const ctrlLamp4WText = document.getElementById('ctrlLamp4WText');
+      const ctrlFan1WText = document.getElementById('ctrlFan1WText');
+
+      // Energy DOM Elements
+      const activeWattMath = document.getElementById('activeWattMath');
+      const energyBreakdownText = document.getElementById('energyBreakdownText');
+      const gaugePercent = document.getElementById('gaugePercent');
+      const gaugeStroke = document.getElementById('energyGaugeStroke');
+      const cfgLampW = document.getElementById('cfgLampW');
+      const cfgFanW = document.getElementById('cfgFanW');
+      const cfgLabHours = document.getElementById('cfgLabHours');
+      const energyBaselineKwh = document.getElementById('energyBaselineKwh');
+      const energyBaselineSub = document.getElementById('energyBaselineSub');
+      const energySmartKwh = document.getElementById('energySmartKwh');
+      const energySavingsPercent = document.getElementById('energySavingsPercent');
+      const monthlyAvoidanceText = document.getElementById('monthlyAvoidanceText');
+
+      // Buttons
+      const btnSimEntry = document.getElementById('btnSimEntry');
+      const btnSimExit = document.getElementById('btnSimExit');
+      const btnResetDemo = document.getElementById('btnResetDemo');
+      const btnToggleMode = document.getElementById('btnToggleMode');
+      const btnModeIcon = document.getElementById('btnModeIcon');
+      const btnModeText = document.getElementById('btnModeText');
+      const modeStatusText = document.getElementById('modeStatusText');
+      const modeIcon = document.getElementById('modeIcon');
+
+      // Controls View elements
+      const btnSelectAutoMode = document.getElementById('btnSelectAutoMode');
+      const btnSelectManualMode = document.getElementById('btnSelectManualMode');
+      const autoModeRadioDot = document.getElementById('autoModeRadioDot');
+      const manualModeRadioDot = document.getElementById('manualModeRadioDot');
+      const chipR1 = document.getElementById('chipR1');
+      const chipR2 = document.getElementById('chipR2');
+      const chipR3 = document.getElementById('chipR3');
+      const chipR4 = document.getElementById('chipR4');
+      const chipR5 = document.getElementById('chipR5');
+
+      // Settings View elements
+      const btnSetDemoMode = document.getElementById('btnSetDemoMode');
+      const btnSetLiveBlynkMode = document.getElementById('btnSetLiveBlynkMode');
+      const demoModeRadioDot = document.getElementById('demoModeRadioDot');
+      const liveModeRadioDot = document.getElementById('liveModeRadioDot');
+      const settingsMqttDetail = document.getElementById('settingsMqttDetail');
+      const settingsMqttPill = document.getElementById('settingsMqttPill');
+
+      // Appliances Elements
+      const cardLamp1 = document.getElementById('cardLamp1');
+      const cardLamp2 = document.getElementById('cardLamp2');
+      const cardLamp3 = document.getElementById('cardLamp3');
+      const cardLamp4 = document.getElementById('cardLamp4');
+      const cardFan1 = document.getElementById('cardFan1');
+
+      const glowLamp1 = document.getElementById('glowLamp1');
+      const glowLamp2 = document.getElementById('glowLamp2');
+      const glowLamp3 = document.getElementById('glowLamp3');
+      const glowLamp4 = document.getElementById('glowLamp4');
+      const glowFan1 = document.getElementById('glowFan1');
+
+      const badgeLamp1 = document.getElementById('badgeLamp1');
+      const badgeLamp2 = document.getElementById('badgeLamp2');
+      const badgeLamp3 = document.getElementById('badgeLamp3');
+      const badgeLamp4 = document.getElementById('badgeLamp4');
+      const badgeFan1 = document.getElementById('badgeFan1');
+
+      const svgFan1 = document.getElementById('svgFan1');
+
+      const iconBoxLamp1 = document.getElementById('iconBoxLamp1');
+      const iconBoxLamp2 = document.getElementById('iconBoxLamp2');
+      const iconBoxLamp3 = document.getElementById('iconBoxLamp3');
+      const iconBoxLamp4 = document.getElementById('iconBoxLamp4');
+
+      const toggleR1 = document.getElementById('toggleR1');
+      const toggleR2 = document.getElementById('toggleR2');
+      const toggleR3 = document.getElementById('toggleR3');
+      const toggleR4 = document.getElementById('toggleR4');
+      const toggleR5 = document.getElementById('toggleR5');
+
+      const masterSwitch2 = document.getElementById('toggleMasterSwitch2');
+      const masterKnob2 = document.getElementById('masterKnob2');
+
+      const eventLogContainer = document.getElementById('eventLogContainer');
+
+      // Tab switcher function
+      window.switchNavTab = function(target) {
+        if (!viewPanels[target]) return;
+
+        // Hide all views
+        Object.keys(viewPanels).forEach(key => {
+          if (viewPanels[key]) {
+            viewPanels[key].classList.add('hidden');
+          }
+        });
+
+        // Show selected view
+        viewPanels[target].classList.remove('hidden');
+
+        // Update nav styles
+        navLinks.forEach(link => {
+          const path = link.getAttribute('data-path');
+          if (path === target) {
+            link.className = 'flex-1 min-h-[44px] flex flex-col items-center justify-center gap-0.5 transition-colors text-primary font-semibold';
+            link.setAttribute('aria-current', 'page');
+          } else {
+            link.className = 'flex-1 min-h-[44px] flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors';
+            link.removeAttribute('aria-current');
+          }
+        });
+
+        // Update header page title
+        const titles = {
+          dashboard: 'Dashboard',
+          controls: 'Relay Controls',
+          energy: 'Energy Analytics',
+          history: 'Sensor History',
+          settings: 'System & Blynk Setup'
+        };
+        if (headerTitle) headerTitle.textContent = titles[target] || 'Dashboard';
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      // Attach click events to nav items
+      document.addEventListener('click', (e) => {
+        const link = e.target.closest('nav a[data-path]');
+        if (!link) return;
+        e.preventDefault();
+        switchNavTab(link.getAttribute('data-path'));
+      });
+
+      function getTimestamp() {
+        const d = new Date();
+        return d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit', second: '2-digit' });
+      }
+
+      function showToast(msg, iconName, isGreen = true) {
+        if (!toastEl) return;
+        toastText.textContent = msg;
+        toastIcon.textContent = iconName || 'sensors';
+        toastIcon.className = `material-symbols-outlined text-[16px] ${isGreen ? 'text-primary' : 'text-tertiary'}`;
+        toastEl.classList.remove('opacity-0', 'translate-y-[-8px]', 'pointer-events-none');
+        toastEl.classList.add('opacity-100', 'translate-y-0');
+
+        setTimeout(() => {
+          toastEl.classList.add('opacity-0', 'translate-y-[-8px]', 'pointer-events-none');
+          toastEl.classList.remove('opacity-100', 'translate-y-0');
+        }, 1800);
+      }
+
+      function appendLog(action, pinDetail, colorClass, category = 'sensors') {
+        if (!eventLogContainer) return;
+        const div = document.createElement('div');
+        div.className = 'log-item p-2 rounded-lg bg-surface-container flex items-center justify-between transition-all duration-300';
+        div.setAttribute('data-category', category);
+        div.innerHTML = `
+          <div class="flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full ${colorClass} shrink-0"></span>
+            <div>
+              <p class="font-label-sm text-label-sm font-medium text-on-surface">${action}</p>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">${getTimestamp()} · ${pinDetail}</p>
+            </div>
+          </div>
+          <span class="font-label-sm text-label-sm text-primary px-1.5 py-0.5 rounded bg-primary/10 shrink-0">[Demo Data]</span>
+        `;
+        eventLogContainer.insertBefore(div, eventLogContainer.firstChild);
+      }
+
+      function updateEnergyCalculations() {
+        // Calculate total load
+        let currentLoad = 0;
+        let activeCount = 0;
+        let lampLoad = 0;
+        let fanLoad = 0;
+
+        if (appliances.lamp1) { currentLoad += lampWattage; lampLoad += lampWattage; activeCount++; }
+        if (appliances.lamp2) { currentLoad += lampWattage; lampLoad += lampWattage; activeCount++; }
+        if (appliances.lamp3) { currentLoad += lampWattage; lampLoad += lampWattage; activeCount++; }
+        if (appliances.lamp4) { currentLoad += lampWattage; lampLoad += lampWattage; activeCount++; }
+        if (appliances.fan1) { currentLoad += fanWattage; fanLoad += fanWattage; activeCount++; }
+
+        const maxTotalWatt = (lampWattage * 4) + (fanWattage * 1);
+
+        if (heroWatt) heroWatt.textContent = `${currentLoad} W Active`;
+        if (activeWattMath) activeWattMath.textContent = currentLoad;
+        if (appCountLabel) appCountLabel.textContent = `${activeCount}/5 Devices ON (${currentLoad} W)`;
+        if (energyBreakdownText) energyBreakdownText.textContent = `Lamps (${lampLoad}W) + Fans (${fanLoad}W)`;
+
+        // Gauge sync
+        const percent = maxTotalWatt > 0 ? Math.min(100, Math.round((currentLoad / maxTotalWatt) * 100)) : 0;
+        if (gaugePercent) gaugePercent.textContent = `${percent}%`;
+        if (gaugeStroke) gaugeStroke.setAttribute('stroke-dasharray', `${percent}, 100`);
+
+        // Update Watt text labels across views
+        if (cardLamp1Watt) cardLamp1Watt.textContent = `${lampWattage} W`;
+        if (cardLamp2Watt) cardLamp2Watt.textContent = `${lampWattage} W`;
+        if (cardLamp3Watt) cardLamp3Watt.textContent = `${lampWattage} W`;
+        if (cardLamp4Watt) cardLamp4Watt.textContent = `${lampWattage} W`;
+        if (cardFan1Watt) cardFan1Watt.textContent = `${fanWattage} W`;
+
+        if (ctrlLamp1WText) ctrlLamp1WText.textContent = `${lampWattage}W`;
+        if (ctrlLamp2WText) ctrlLamp2WText.textContent = `${lampWattage}W`;
+        if (ctrlLamp3WText) ctrlLamp3WText.textContent = `${lampWattage}W`;
+        if (ctrlLamp4WText) ctrlLamp4WText.textContent = `${lampWattage}W`;
+        if (ctrlFan1WText) ctrlFan1WText.textContent = `${fanWattage}W`;
+
+        // Mathematical Savings
+        const baselineKwh = ((maxTotalWatt * labHours) / 1000).toFixed(2);
+        const smartKwh = ((maxTotalWatt * labHours * 0.45) / 1000).toFixed(2);
+        const monthlySavings = (((baselineKwh - smartKwh) * 22)).toFixed(2);
+
+        if (energyBaselineKwh) energyBaselineKwh.innerHTML = `${baselineKwh} <span class="font-body-sm text-body-sm">kWh</span>`;
+        if (energyBaselineSub) energyBaselineSub.textContent = `Continuous ON (${labHours} hrs)`;
+        if (energySmartKwh) energySmartKwh.innerHTML = `${smartKwh} <span class="font-body-sm text-body-sm">kWh</span>`;
+        if (energySavingsPercent) energySavingsPercent.textContent = `55% Saved (Vacant cuts)`;
+        if (monthlyAvoidanceText) monthlyAvoidanceText.textContent = `~${monthlySavings} kWh / room`;
+      }
+
+      function updateUI() {
+        // Count Text
+        if (countEl) countEl.textContent = studentCount;
+
+        // Occupancy Badge & Glow
+        if (studentCount > 0) {
+          if (occBadge) occBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-primary-container/20 text-primary shadow-[0_0_16px_rgba(16,185,129,0.3)] transition-all duration-500';
+          if (occText) occText.textContent = 'OCCUPIED';
+          if (occDot) occDot.className = 'w-2.5 h-2.5 rounded-full bg-primary animate-pulse';
+          if (occGlow) occGlow.className = 'absolute -right-12 -top-12 w-44 h-44 rounded-full bg-primary/15 blur-2xl pointer-events-none transition-all duration-700';
+        } else {
+          if (occBadge) occBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant transition-all duration-500';
+          if (occText) occText.textContent = 'EMPTY';
+          if (occDot) occDot.className = 'w-2.5 h-2.5 rounded-full bg-outline-variant';
+          if (occGlow) occGlow.className = 'absolute -right-12 -top-12 w-44 h-44 rounded-full bg-surface-container-highest/20 blur-2xl pointer-events-none transition-all duration-700';
+        }
+
+        // Auto mode logic
+        if (isAutoMode) {
+          if (studentCount > 0) {
+            appliances.lamp1 = true;
+            appliances.lamp2 = true;
+            appliances.lamp3 = true;
+            appliances.lamp4 = true;
+            appliances.fan1 = true;
+          } else {
+            appliances.lamp1 = false;
+            appliances.lamp2 = false;
+            appliances.lamp3 = false;
+            appliances.lamp4 = false;
+            appliances.fan1 = false;
+          }
+        }
+
+        // Check Master kill switch
+        if (!masterPower) {
+          appliances.lamp1 = false;
+          appliances.lamp2 = false;
+          appliances.lamp3 = false;
+          appliances.lamp4 = false;
+          appliances.fan1 = false;
+        }
+
+        // Sync Lamps
+        syncApplianceCard(cardLamp1, glowLamp1, badgeLamp1, iconBoxLamp1, appliances.lamp1, 'lamp');
+        syncApplianceCard(cardLamp2, glowLamp2, badgeLamp2, iconBoxLamp2, appliances.lamp2, 'lamp');
+        syncApplianceCard(cardLamp3, glowLamp3, badgeLamp3, iconBoxLamp3, appliances.lamp3, 'lamp');
+        syncApplianceCard(cardLamp4, glowLamp4, badgeLamp4, iconBoxLamp4, appliances.lamp4, 'lamp');
+
+        // Sync Fans
+        syncApplianceCard(cardFan1, glowFan1, badgeFan1, svgFan1, appliances.fan1, 'fan');
+
+        // Sync Manual Relay buttons & chips
+        updateRelayButton(toggleR1, chipR1, appliances.lamp1);
+        updateRelayButton(toggleR2, chipR2, appliances.lamp2);
+        updateRelayButton(toggleR3, chipR3, appliances.lamp3);
+        updateRelayButton(toggleR4, chipR4, appliances.lamp4);
+        updateRelayButton(toggleR5, chipR5, appliances.fan1);
+
+        // Calculate and refresh energy numbers
+        updateEnergyCalculations();
+      }
+
+      function syncApplianceCard(card, glow, badge, iconOrSvg, isOn, type) {
+        if (!card || !badge || !glow) return;
+        if (isOn) {
+          badge.textContent = 'ON';
+          badge.className = 'font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full bg-primary/15 text-primary';
+          glow.classList.remove('opacity-0');
+          glow.classList.add('opacity-100');
+
+          if (type === 'fan' && iconOrSvg) {
+            iconOrSvg.classList.add('animate-spin');
+            if (iconOrSvg.parentElement) iconOrSvg.parentElement.className = 'w-9 h-9 rounded-lg bg-secondary-container/30 text-secondary flex items-center justify-center shadow-[0_0_12px_rgba(76,215,246,0.35)]';
+          } else if (iconOrSvg) {
+            iconOrSvg.className = 'w-9 h-9 rounded-lg bg-tertiary-container/30 text-tertiary flex items-center justify-center shadow-[0_0_12px_rgba(245,158,11,0.35)] transition-all';
+          }
+        } else {
+          badge.textContent = 'OFF';
+          badge.className = 'font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant';
+          glow.classList.remove('opacity-100');
+          glow.classList.add('opacity-0');
+
+          if (type === 'fan' && iconOrSvg) {
+            iconOrSvg.classList.remove('animate-spin');
+            if (iconOrSvg.parentElement) iconOrSvg.parentElement.className = 'w-9 h-9 rounded-lg bg-surface-container text-outline-variant flex items-center justify-center';
+          } else if (iconOrSvg) {
+            iconOrSvg.className = 'w-9 h-9 rounded-lg bg-surface-container text-outline-variant flex items-center justify-center transition-all';
+          }
+        }
+      }
+
+      function updateRelayButton(btn, chip, isOn) {
+        if (btn) {
+          if (isOn) {
+            btn.textContent = 'CLOSED (ON)';
+            btn.className = 'px-3 py-1 rounded bg-primary/20 text-primary text-label-sm font-label-sm font-semibold active:scale-95 transition-all';
+          } else {
+            btn.textContent = 'OPEN (OFF)';
+            btn.className = 'px-3 py-1 rounded bg-surface-container text-on-surface-variant text-label-sm font-label-sm font-semibold active:scale-95 transition-all';
+          }
+        }
+        if (chip) {
+          if (isOn) {
+            chip.textContent = 'CONFIRMED';
+            chip.className = 'px-1.5 py-0.2 rounded text-[10px] bg-primary/10 text-primary font-medium';
+          } else {
+            chip.textContent = 'STANDBY';
+            chip.className = 'px-1.5 py-0.2 rounded text-[10px] bg-surface-container-high text-on-surface-variant font-medium';
+          }
+        }
+      }
+
+      function setMode(auto) {
+        isAutoMode = auto;
+        if (isAutoMode) {
+          if (btnModeText) btnModeText.textContent = 'Switch to Manual';
+          if (btnModeIcon) btnModeIcon.textContent = 'toggle_on';
+          if (modeIcon) modeIcon.textContent = 'smart_toy';
+          if (modeStatusText) modeStatusText.innerHTML = '<strong class="text-on-surface font-semibold">Auto Mode:</strong> Occupancy Driven';
+          
+          if (btnSelectAutoMode) btnSelectAutoMode.className = 'p-3 rounded-lg border flex flex-col gap-1 text-left transition-all border-primary bg-primary/10 text-on-surface';
+          if (btnSelectManualMode) btnSelectManualMode.className = 'p-3 rounded-lg border border-surface-container-high bg-surface-container/60 flex flex-col gap-1 text-left transition-all text-on-surface hover:border-tertiary';
+          if (autoModeRadioDot) autoModeRadioDot.className = 'w-2 h-2 rounded-full bg-primary';
+          if (manualModeRadioDot) manualModeRadioDot.className = 'w-2 h-2 rounded-full bg-outline-variant';
+
+          showToast('Autonomous Occupancy Mode Active', 'smart_toy', true);
+          appendLog('Mode Switched -> Autonomous Mode', 'Virtual Pin V2 = 0', 'bg-secondary', 'system');
+        } else {
+          if (btnModeText) btnModeText.textContent = 'Switch to Auto';
+          if (btnModeIcon) btnModeIcon.textContent = 'toggle_off';
+          if (modeIcon) modeIcon.textContent = 'handyman';
+          if (modeStatusText) modeStatusText.innerHTML = '<strong class="text-tertiary font-semibold">Manual Mode:</strong> Relays Overridden';
+          
+          if (btnSelectAutoMode) btnSelectAutoMode.className = 'p-3 rounded-lg border border-surface-container-high bg-surface-container/60 flex flex-col gap-1 text-left transition-all text-on-surface hover:border-primary';
+          if (btnSelectManualMode) btnSelectManualMode.className = 'p-3 rounded-lg border flex flex-col gap-1 text-left transition-all border-tertiary bg-tertiary/10 text-on-surface';
+          if (autoModeRadioDot) autoModeRadioDot.className = 'w-2 h-2 rounded-full bg-outline-variant';
+          if (manualModeRadioDot) manualModeRadioDot.className = 'w-2 h-2 rounded-full bg-tertiary';
+
+          showToast('Manual Relay Override Activated', 'handyman', false);
+          appendLog('Mode Switched -> Manual Override', 'Virtual Pin V2 = 1', 'bg-tertiary', 'system');
+        }
+        updateUI();
+      }
+
+      // Event Listeners for Simulation Dock
+      if (btnSimEntry) {
+        btnSimEntry.addEventListener('click', () => {
+          studentCount++;
+          if (recentEventText) recentEventText.innerHTML = `Last Event: <span class="text-on-surface font-medium">IR1 Entrance (+1 Student)</span> at ${getTimestamp()}`;
+          appendLog(`IR1 Trigger: Student entered (Count: ${studentCount})`, 'Pin D1 Rising Edge', 'bg-primary', 'sensors');
+          showToast(`Student Entered (+1). Count: ${studentCount}`, 'person_add', true);
+          updateUI();
+        });
+      }
+
+      if (btnSimExit) {
+        btnSimExit.addEventListener('click', () => {
+          if (studentCount > 0) {
+            studentCount--;
+            if (recentEventText) recentEventText.innerHTML = `Last Event: <span class="text-on-surface font-medium">IR2 Exit (-1 Student)</span> at ${getTimestamp()}`;
+            appendLog(`IR2 Trigger: Student exited (Count: ${studentCount})`, 'Pin D2 Falling Edge', 'bg-tertiary', 'sensors');
+            showToast(`Student Exited (-1). Count: ${studentCount}`, 'person_remove', false);
+            updateUI();
+          } else {
+            showToast('Lab is already vacant (Count: 0)', 'warning', false);
+          }
+        });
+      }
+
+      if (btnResetDemo) {
+        btnResetDemo.addEventListener('click', () => {
+          studentCount = 0;
+          if (recentEventText) recentEventText.innerHTML = `Last Event: <span class="text-on-surface font-medium">Reset Demo Triggered</span> at ${getTimestamp()}`;
+          appendLog('Hardware Reset: Lab Count Cleared (0)', 'Blynk Pin V0 Zeroed', 'bg-error', 'system');
+          showToast('Room Reset: All appliances powered down', 'restart_alt', false);
+          updateUI();
+        });
+      }
+
+      if (btnToggleMode) {
+        btnToggleMode.addEventListener('click', () => {
+          setMode(!isAutoMode);
+        });
+      }
+
+      if (btnSelectAutoMode) {
+        btnSelectAutoMode.addEventListener('click', () => setMode(true));
+      }
+      if (btnSelectManualMode) {
+        btnSelectManualMode.addEventListener('click', () => setMode(false));
+      }
+
+      // Master Relay Killswitch
+      function toggleMaster() {
+        masterPower = !masterPower;
+        const knob = masterKnob2;
+        const sw = masterSwitch2;
+        if (masterPower) {
+          if (sw) sw.className = 'relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full bg-primary p-0.5 transition-colors duration-200';
+          if (knob) knob.className = 'pointer-events-none inline-block h-6 w-6 translate-x-5 transform rounded-full bg-on-primary shadow ring-0 transition duration-200';
+          showToast('Master Circuit Restored', 'power', true);
+          appendLog('Master Isolation Relay CLOSED', 'Virtual Pin V3 HIGH', 'bg-primary', 'relays');
+        } else {
+          if (sw) sw.className = 'relative inline-flex h-7 w-12 shrink-0 cursor-pointer rounded-full bg-surface-container-highest p-0.5 transition-colors duration-200';
+          if (knob) knob.className = 'pointer-events-none inline-block h-6 w-6 translate-x-0 transform rounded-full bg-outline shadow ring-0 transition duration-200';
+          showToast('Master Circuit Cutoff Engaged', 'power_off', false);
+          appendLog('EMERGENCY: Master Relay OPENED', 'Virtual Pin V3 LOW', 'bg-error', 'relays');
+        }
+        updateUI();
+      }
+
+      if (masterSwitch2) masterSwitch2.addEventListener('click', toggleMaster);
+
+      // Manual Toggles handler with confirmation feedback
+      function makeToggleHandler(key, name, pin, chipEl) {
+        return function() {
+          if (!masterPower) {
+            showToast('Cannot switch: Master Relay is OPEN', 'error', false);
+            return;
+          }
+          if (isAutoMode) {
+            setMode(false);
+            showToast('Auto Mode decoupled for manual action', 'tune', false);
+          }
+          if (chipEl) {
+            chipEl.textContent = 'UPDATING...';
+            chipEl.className = 'px-1.5 py-0.2 rounded text-[10px] bg-tertiary/10 text-tertiary font-medium animate-pulse';
+          }
+          setTimeout(() => {
+            appliances[key] = !appliances[key];
+            appendLog(`${name} manually ${appliances[key] ? 'CLOSED (ON)' : 'OPENED (OFF)'}`, `${pin} toggled`, appliances[key] ? 'bg-primary' : 'bg-outline-variant', 'relays');
+            showToast(`${name} set ${appliances[key] ? 'ON' : 'OFF'}`, 'check_circle', appliances[key]);
+            updateUI();
+          }, 150);
+        };
+      }
+
+      if (toggleR1) toggleR1.addEventListener('click', makeToggleHandler('lamp1', 'Relay 1 (Lamp 1)', 'GPIO 14 [D5]', chipR1));
+      if (toggleR2) toggleR2.addEventListener('click', makeToggleHandler('lamp2', 'Relay 2 (Lamp 2)', 'GPIO 12 [D6]', chipR2));
+      if (toggleR3) toggleR3.addEventListener('click', makeToggleHandler('lamp3', 'Relay 3 (Lamp 3)', 'GPIO 13 [D7]', chipR3));
+      if (toggleR4) toggleR4.addEventListener('click', makeToggleHandler('lamp4', 'Relay 4 (Lamp 4)', 'GPIO 15 [D8]', chipR4));
+      if (toggleR5) toggleR5.addEventListener('click', makeToggleHandler('fan1', 'Relay 5 (Fan 1)', 'GPIO 16 [D0]', chipR5));
+
+      // Energy Configuration inputs
+      if (cfgLampW) {
+        cfgLampW.addEventListener('input', (e) => {
+          lampWattage = parseInt(e.target.value) || 20;
+          updateEnergyCalculations();
+        });
+      }
+      if (cfgFanW) {
+        cfgFanW.addEventListener('input', (e) => {
+          fanWattage = parseInt(e.target.value) || 75;
+          updateEnergyCalculations();
+        });
+      }
+      if (cfgLabHours) {
+        cfgLabHours.addEventListener('input', (e) => {
+          labHours = parseInt(e.target.value) || 8;
+          updateEnergyCalculations();
+        });
+      }
+
+      // History Filter buttons
+      const filterBtns = document.querySelectorAll('.log-filter-btn');
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(b => {
+            b.className = 'log-filter-btn flex-1 py-1 text-center rounded text-label-sm font-medium transition-colors text-on-surface-variant hover:text-on-surface';
+          });
+          btn.className = 'log-filter-btn flex-1 py-1 text-center rounded text-label-sm font-medium transition-colors bg-surface-container-high text-primary shadow-sm';
+
+          const items = document.querySelectorAll('#eventLogContainer .log-item');
+          items.forEach(item => {
+            const cat = item.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              item.style.display = 'flex';
+            } else {
+              item.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // Settings Mode Switcher (Demo vs Live Blynk)
+      function setTelemetryMode(isDemo) {
+        isDemoMode = isDemo;
+        if (isDemo) {
+          if (btnSetDemoMode) btnSetDemoMode.className = 'p-3 rounded-lg border flex flex-col gap-1 text-left transition-all border-tertiary bg-tertiary/10 text-on-surface';
+          if (btnSetLiveBlynkMode) btnSetLiveBlynkMode.className = 'p-3 rounded-lg border border-surface-container-high bg-surface-container/60 flex flex-col gap-1 text-left transition-all text-on-surface hover:border-primary';
+          if (demoModeRadioDot) demoModeRadioDot.className = 'w-2 h-2 rounded-full bg-tertiary';
+          if (liveModeRadioDot) liveModeRadioDot.className = 'w-2 h-2 rounded-full bg-outline-variant';
+
+          if (telemetryModeBadge) telemetryModeBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary-container/20 text-tertiary shadow-[0_0_12px_rgba(245,158,11,0.25)]';
+          if (telemetryModePing) telemetryModePing.className = 'w-2 h-2 rounded-full bg-tertiary animate-ping';
+          if (telemetryModeLabel) telemetryModeLabel.textContent = 'Demo Mode Active';
+
+          if (settingsMqttDetail) settingsMqttDetail.textContent = 'Presentation sandbox · NodeMCU Simulated';
+          if (settingsMqttPill) {
+            settingsMqttPill.textContent = 'SIMULATING';
+            settingsMqttPill.className = 'font-label-sm text-label-sm text-tertiary font-bold px-2 py-0.5 rounded-full bg-tertiary/15';
+          }
+          showToast('Switched to Presentation Simulator Mode', 'developer_board', false);
+          appendLog('Telemetry Mode -> Presentation Demo', 'Mock telemetry active', 'bg-tertiary', 'system');
+        } else {
+          if (btnSetDemoMode) btnSetDemoMode.className = 'p-3 rounded-lg border border-surface-container-high bg-surface-container/60 flex flex-col gap-1 text-left transition-all text-on-surface hover:border-tertiary';
+          if (btnSetLiveBlynkMode) btnSetLiveBlynkMode.className = 'p-3 rounded-lg border flex flex-col gap-1 text-left transition-all border-primary bg-primary/10 text-on-surface';
+          if (demoModeRadioDot) demoModeRadioDot.className = 'w-2 h-2 rounded-full bg-outline-variant';
+          if (liveModeRadioDot) liveModeRadioDot.className = 'w-2 h-2 rounded-full bg-primary';
+
+          if (telemetryModeBadge) telemetryModeBadge.className = 'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary-container/20 text-primary shadow-[0_0_12px_rgba(78,222,163,0.25)]';
+          if (telemetryModePing) telemetryModePing.className = 'w-2 h-2 rounded-full bg-primary animate-ping';
+          if (telemetryModeLabel) telemetryModeLabel.textContent = 'Blynk Live Mode';
+
+          if (settingsMqttDetail) settingsMqttDetail.textContent = 'No backend linked · see README';
+          if (settingsMqttPill) {
+            settingsMqttPill.textContent = 'NOT LINKED';
+            settingsMqttPill.className = 'font-label-sm text-label-sm text-primary font-bold px-2 py-0.5 rounded-full bg-primary/15';
+          }
+          showToast('Live mode needs your backend (see README); showing demo values', 'cloud_done', true);
+          appendLog('Telemetry Mode -> Live Blynk IoT Cloud', 'No backend configured', 'bg-primary', 'system');
+        }
+      }
+
+      if (btnSetDemoMode) btnSetDemoMode.addEventListener('click', () => setTelemetryMode(true));
+      if (btnSetLiveBlynkMode) btnSetLiveBlynkMode.addEventListener('click', () => setTelemetryMode(false));
+
+      // Initial Sync
+      updateUI();
+    })();
+  </script>
+</div></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_-1px_12px_rgba(0,0,0,0.3)]" data-active-classes="text-primary font-semibold"><div class="flex items-center justify-between h-16 px-space-xs"><a aria-current="page" class="flex-1 min-h-[44px] flex flex-col items-center justify-center gap-0.5 transition-colors text-primary font-semibold cursor-pointer" data-path="dashboard" href="#dashboard"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-label-sm text-label-sm">Dashboard</span></a><a class="flex-1 min-h-[44px] flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer" data-path="controls" href="#controls"><span class="material-symbols-outlined text-[22px]">tune</span><span class="font-label-sm text-label-sm">Controls</span></a><a class="flex-1 min-h-[44px] flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer" data-path="energy" href="#energy"><span class="material-symbols-outlined text-[22px]">bolt</span><span class="font-label-sm text-label-sm">Energy</span></a><a class="flex-1 min-h-[44px] flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer" data-path="history" href="#history"><span class="material-symbols-outlined text-[22px]">history</span><span class="font-label-sm text-label-sm">History</span></a><a class="flex-1 min-h-[44px] flex flex-col items-center justify-center gap-0.5 text-on-surface-variant hover:text-on-surface transition-colors cursor-pointer" data-path="settings" href="#connect"><span class="material-symbols-outlined text-[22px]">settings</span><span class="font-label-sm text-label-sm">Settings</span></a></div></nav>
+<style>
+#lumiFab{position:fixed;right:14px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:60;display:none;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;border:0;background:#4edea3;color:#003824;font:700 15px/1 "Atkinson Hyperlegible Next",Inter,system-ui,sans-serif;box-shadow:0 6px 22px rgba(78,222,163,.45);cursor:pointer;min-height:48px}
+#lumiFab.show{display:flex}#lumiFab .bulb{animation:lumiGlow 2.6s ease-in-out infinite}
+@keyframes lumiGlow{50%{filter:drop-shadow(0 0 6px #ffb95f)}}
+#lumiPanel{position:fixed;left:10px;right:10px;bottom:calc(84px + env(safe-area-inset-bottom,0px));z-index:61;max-width:460px;margin-left:auto;height:min(72vh,540px);display:none;flex-direction:column;background:#1e1a1e;border:1px solid #3c4a42;border-radius:22px;box-shadow:0 14px 44px rgba(0,0,0,.6);color:#e9e0e5;font:15px/1.45 "Atkinson Hyperlegible Next",Inter,system-ui,sans-serif;overflow:hidden}
+#lumiPanel.open{display:flex}
+#lumiHead{display:flex;align-items:center;gap:10px;padding:12px 14px;background:#221e22;border-bottom:1px solid #3c4a42}
+#lumiHead b{font-family:"Bodoni Moda",serif;font-size:19px}#lumiHead small{display:block;color:#bbcabf;font-size:12px}
+#lumiHead button{margin-left:auto;background:transparent;border:0;color:#e9e0e5;font-size:22px;min-width:44px;min-height:44px;cursor:pointer}
+#lumiMsgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.lm{max-width:86%;padding:9px 12px;border-radius:16px;white-space:pre-wrap;word-wrap:break-word}
+.lm.bot{background:#2d292c;align-self:flex-start;border-bottom-left-radius:4px}.lm.me{background:#4edea3;color:#003824;align-self:flex-end;border-bottom-right-radius:4px}
+.lm.err{background:#93000a;color:#ffdad6}
+#lumiChips{display:flex;gap:6px;flex-wrap:wrap;padding:0 12px 8px}
+#lumiChips button{background:#2d292c;color:#4cd7f6;border:1px solid #3c4a42;border-radius:999px;padding:7px 12px;font-size:13px;cursor:pointer;min-height:36px}
+#lumiForm{display:flex;gap:8px;padding:10px;border-top:1px solid #3c4a42;background:#221e22}
+#lumiIn{flex:1;min-height:44px;border-radius:14px;border:1px solid #3c4a42;background:#161216;color:#e9e0e5;padding:8px 12px;font:inherit}
+#lumiSend{min-width:56px;min-height:44px;border-radius:14px;border:0;background:#4edea3;color:#003824;font-weight:700;cursor:pointer}
+#lumiSend:disabled{opacity:.5}
+#lumiFab:focus-visible,#lumiIn:focus-visible,#lumiSend:focus-visible,#lumiChips button:focus-visible,#lumiHead button:focus-visible{outline:3px solid #4cd7f6;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){#lumiFab .bulb{animation:none}}
+</style>
+<button id="lumiFab" aria-label="Open Lumi, the help assistant"><span class="material-symbols-outlined bulb" style="font-variation-settings:'FILL' 1">lightbulb</span>Ask Lumi</button>
+<section id="lumiPanel" role="dialog" aria-label="Lumi help chat">
+<div id="lumiHead"><span class="material-symbols-outlined" style="color:#ffb95f;font-variation-settings:'FILL' 1">lightbulb</span><div><b>Lumi</b><small>Your smart classroom guide</small></div><button id="lumiClose" aria-label="Close chat">✕</button></div>
+<div id="lumiMsgs" aria-live="polite"></div>
+<div id="lumiChips"></div>
+<div id="lumiForm"><input id="lumiIn" type="text" placeholder="Ask me anything…" aria-label="Your question" autocomplete="off"><button id="lumiSend">Send</button></div>
+</section>
+<script>
+(function(){
+  var fab=document.getElementById('lumiFab'),panel=document.getElementById('lumiPanel'),msgs=document.getElementById('lumiMsgs'),inp=document.getElementById('lumiIn'),send=document.getElementById('lumiSend'),chips=document.getElementById('lumiChips');
+  var ask=null,hist=[],busy=false,ctl=null;
+  var SYS="You are Lumi, the friendly in-app assistant of the Smart Classroom Energy Saver app, a first-year engineering IoT project. Hardware: NodeMCU ESP8266, IR sensor 1 (entry) and IR sensor 2 (exit) at the door, a relay module driving 4 lamps and 1 ceiling fan, a 16x2 I2C LCD and Blynk. Rules: IR1 adds one student, IR2 removes one, the count never goes below zero. Auto mode turns all lamps and the fan ON when the count is above zero and OFF at zero. Manual mode lets the caretaker switch each relay from the Controls tab. App tabs: Dashboard (student count, occupancy, appliance cards, simulate entry/exit, reset, Auto/Manual switch), Controls (master switch and 5 relays), Energy (wattage settings, energy figures are estimates because there is no energy meter), History (event log with filters), Settings (Demo vs Live mode; live Blynk is not linked until the owner sets up a backend, and the Blynk token must never go in the browser). In Demo Mode all values are simulated. Answer ANY question the person asks, whether it is about this app or anything else (general knowledge, school work, coding, advice), clearly and honestly. Keep replies short, in plain text with no markdown symbols, and say so when you are unsure. Do not invent facts about the app that are not listed here.";
+  function add(t,c){var d=document.createElement('div');d.className='lm '+c;d.textContent=t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d}
+  function open(){panel.classList.add('open');fab.classList.remove('show');inp.focus()}
+  function close(){panel.classList.remove('open');fab.classList.add('show');fab.focus()}
+  fab.onclick=open;document.getElementById('lumiClose').onclick=close;
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('open'))close()});
+  add("Hi, I’m Lumi! Ask me how to use the app, how the sensors and relays work, or anything else on your mind.",'bot');
+  ["How do I use Demo Mode?","Why are the lamps OFF?","What does Manual mode do?","How is energy estimated?"].forEach(function(q){var b=document.createElement('button');b.textContent=q;b.onclick=function(){go(q)};chips.appendChild(b)});
+  function go(q){
+    q=(q||inp.value).trim();if(!q||busy||!ask)return;
+    inp.value='';chips.style.display='none';add(q,'me');hist.push({role:'user',content:q});
+    var state='';try{state=JSON.stringify(window.getClassroomState())}catch(e){}
+    var input=[{role:'user',content:SYS+"\nCurrent app state (JSON): "+state+"\nReply as Lumi to the conversation that follows."},{role:'assistant',content:"Understood. I’m Lumi and I’m ready to help."}].concat(hist.slice(-12));
+    busy=true;send.disabled=true;var out=add('Thinking…','bot');ctl=new AbortController();
+    ask(input,{signal:ctl.signal,cache:false,modelTier:'quick',onText:function(r){if(r&&r.text){out.textContent=r.text;msgs.scrollTop=msgs.scrollHeight}}}).then(function(r){
+      var t=(r&&r.text)||'I couldn’t think of an answer. Please try asking again.';out.textContent=t;hist.push({role:'assistant',content:t})
+    }).catch(function(e){
+      hist.pop();out.className='lm err';
+      out.textContent=e&&e.code==='rate_limited'?'Lumi is getting a lot of questions. Wait a moment, then ask again.':e&&e.code==='not_granted'?'Lumi needs your permission to answer. Reload the page and choose Allow when asked.':'Lumi couldn’t answer just now. Check your connection and ask again.';
+    }).then(function(){busy=false;send.disabled=false;inp.focus()});
+  }
+  send.onclick=function(){go()};inp.addEventListener('keydown',function(e){if(e.key==='Enter')go()});
+  if(window.claude&&window.claude.use){window.claude.use('sample').then(function(s){if(s){ask=s;fab.classList.add('show')}}).catch(function(){})}
+})();
+</script>
+<script>
+(function(){
+  var box=document.getElementById('pxScene');if(!box)return;
+  var prev=null,walk=null,last='';
+  var CL=['#ff6b6b','#4cd7f6','#ffb95f','#b48cff','#4edea3','#ff8fd0'];
+  function r(x,y,w,h,c,o){return '<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'"'+(o?' fill-opacity="'+o+'"':'')+'/>'}
+  function person(x,c,hair){var y=43;return r(x+1,y,4,2,hair)+r(x+1,y+2,4,3,'#ffcf9e')+r(x,y+5,6,5,c)+r(x+1,y+10,2,3,'#241b36')+r(x+3,y+10,2,3,'#241b36')}
+  function draw(st){
+    var A=st.appliances,n=st.studentCount,occ=n>0,o='<svg viewBox="0 0 160 80" xmlns="http://www.w3.org/2000/svg">';
+    o+=r(0,0,160,56,'#2a2140');for(var i=0;i<160;i+=16)o+=r(i,0,1,56,'#241b38');
+    o+=r(0,56,160,24,'#3d2f4f');for(var j=0;j<160;j+=16)o+=r(j,58,8,8,'#46375a')+r(j+8,66,8,8,'#46375a');o+=r(0,56,160,2,'#1a1426');
+    if(occ)o+=r(0,0,160,56,'#ffcf4a',.07);
+    o+=r(3,18,20,38,'#5c4033')+r(6,21,14,35,'#171025')+r(16,40,2,2,'#ffb95f');
+    [[28,'IR1'],[36,'IR2']].forEach(function(b){o+=r(b[0],26,1,30,'#4cd7f6',.5)+'<g class="pxir">'+r(b[0]-1,24,3,3,'#4cd7f6')+r(b[0]-1,55,3,3,'#4cd7f6')+'</g><text x="'+b[0]+'" y="64" font-size="3" fill="#bbcabf" text-anchor="middle">'+b[1]+'</text>'});
+    [48,72,124,148].forEach(function(x,k){var on=A['lamp'+(k+1)];
+      o+=r(x,0,1,6,'#86948a')+(on?'<polygon class="pxcone" points="'+(x-3)+',13 '+(x+4)+',13 '+(x+19)+',56 '+(x-18)+',56" fill="#ffcf4a" fill-opacity=".16"/>':'')+r(x-4,6,9,2,on?'#ffcf4a':'#5a4a6a')+r(x-3,8,7,2,on?'#ffcf4a':'#5a4a6a')+r(x-2,10,5,2,on?'#fff6b0':'#3a2f4a')});
+    var f=A.fan1,c=98,fy=22,col=f?'#4cd7f6':'#6a7a8a';
+    o+=r(c,0,1,fy,'#86948a')+'<g class="'+(f?'pxfa':'')+'">'+r(c-14,fy,29,2,col)+'</g>'+(f?'<g class="pxfb">'+r(c-10,fy-3,7,2,col)+r(c+4,fy+3,7,2,col)+r(c-2,fy-6,3,5,col)+r(c,fy+3,3,5,col)+'</g>':'')+r(c-2,fy-1,5,4,'#e9e0e5');
+    for(var i=0;i<Math.min(n,6);i++)o+='<g class="pxbob" style="animation-delay:-'+(i*230)+'ms">'+person(56+i*15,CL[i%6],i%2?'#3a2418':'#1a1a2e')+'</g>';
+    if(n>6)o+='<text x="156" y="52" font-size="4" fill="#ffcf4a" text-anchor="end">+'+(n-6)+'</text>';
+    if(walk)o+='<g class="pxwalk '+walk+'">'+person(8,'#ffcf4a','#3a2418')+'</g>';
+    o+='<text x="80" y="76" font-size="4" fill="'+(occ?'#ffb95f':'#86948a')+'" text-anchor="middle">'+(occ?'OCCUPIED':'EMPTY')+'  x'+n+'</text></svg>';
+    box.innerHTML=o;box.setAttribute('aria-label','Pixel classroom: '+n+' student(s), '+(occ?'occupied':'empty'))}
+  setInterval(function(){
+    if(!window.getClassroomState)return;var st=window.getClassroomState();
+    var key=JSON.stringify([st.studentCount,st.appliances]);if(key===last)return;last=key;
+    if(prev!==null&&st.studentCount!==prev){walk=st.studentCount>prev?'in':'out';var d=document.getElementById('studentCountDisplay');if(d){d.classList.remove('pxpop');void d.offsetWidth;d.classList.add('pxpop')}}else walk=null;
+    prev=st.studentCount;draw(st);
+  },200);
+})();
+</script>
+</body></html>
